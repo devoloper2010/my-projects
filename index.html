@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Golden Spoon Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Golden<span>Spoon</span></a>
+      <nav class="nav" id="nav">
+        <a href="#menu">Menu</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Delicious food, warm atmosphere</h1>
+        <p>Experience unforgettable flavors at Golden Spoon. Fresh ingredients — local recipes — unforgettable evenings.</p>
+        <a class="btn" href="#reservation">Book a Table</a>
+      </div>
+      <div class="hero-image">
+        <img alt="Restaurant hero" src="Restaurant hero.jpg">
+      </div>
+    </div>
+  </section>
+
+  <section class="about container" id="about">
+    <div class="about-grid">
+      <div>
+        <h2>About Golden Spoon</h2>
+        <p>We are a family-owned restaurant offering seasonal dishes inspired by local traditions and modern techniques. Cozy interior and friendly staff make every meal special.</p>
+        <ul class="features">
+          <li>Fresh, local ingredients</li>
+          <li>Seasonal menu</li>
+          <li>Cozy environment</li>
+        </ul>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="menu container" id="menu">
+    
+    <p class="section-sub">Popular dishes — crafted with love</p>
+
+    <div class="menu-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="starters">Starters</button>
+      <button class="filter-btn" data-filter="mains">Mains</button>
+      <button class="filter-btn" data-filter="desserts">Desserts</button>
+    </div>
+
+    <div class="menu-cards">
+      <!-- Card 1 -->
+      <article class="card" data-category="starters">
+        <img src="starter.jpg" alt="Starter">
+        <div class="card-body">
+          <h3>Fresh Garden Salad</h3>
+          <p class="price">$6.50</p>
+          <p class="desc">Seasonal greens, cherry tomatoes, lemon vinaigrette.</p>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card" data-category="mains">
+        <img src="main.jpg">
+        <div class="card-body">
+          <h3>Grilled Sirloin Steak</h3>
+          <p class="price">$18.00</p>
+          <p class="desc">Served with roasted vegetables and herb butter.</p>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card" data-category="mains">
+        <img src="main2.jpg" alt="Main">
+        <div class="card-body">
+          <h3>Classic Tomato Pasta</h3>
+          <p class="price">$12.00</p>
+          <p class="desc">Handmade pasta, tomato-basil sauce, parmesan.</p>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card" data-category="desserts">
+        <img src="dessert.jpg" alt="Dessert">
+        <div class="card-body">
+          <h3>Chocolate Lava Cake</h3>
+          <p class="price">$7.00</p>
+          <p class="desc">Warm chocolate cake with vanilla ice cream.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="reservation container" id="reservation">
+    <h2>Reserve a Table</h2>
+    <p class="section-sub">We'll make your evening special</p>
+
+    <form id="reservationForm" class="form-grid" novalidate>
+      <label>
+        <span>Name</span>
+        <input type="text" name="name" id="name" placeholder="Your full name" required>
+      </label>
+      <label>
+        <span>Phone</span>
+        <input type="tel" name="phone" id="phone" placeholder="+993 6XX XXX XXX" required>
+      </label>
+      <label>
+        <span>Date</span>
+        <input type="date" name="date" id="date" required>
+      </label>
+      <label>
+        <span>Time</span>
+        <input type="time" name="time" id="time" required>
+      </label>
+      <label class="full">
+        <span>Guests</span>
+        <select name="people" id="people">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5+</option>
+        </select>
+      </label>
+
+      <div class="form-actions full">
+        <button class="btn" type="submit">Request Reservation</button>
+        <p class="form-msg" id="formMsg" aria-live="polite"></p>
+      </div>
+    </form>
+  </section>
+
+  <section class="gallery container" id="gallery">
+    <h2>Gallery</h2>
+    <p class="section-sub">A few moments from Golden Spoon</p>
+    <div class="gallery-grid">
+      <img alt="Dish 1" src="dish1.jpg">
+      <img alt="Dish 2" src="dish2 .jpg">
+      <img alt="Interior 2" src="interior2.jpg">
+    </div>
+    <p class="small">Images from Unsplash — download originals: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h3>Golden Spoon</h3>
+        <p>123 Tasty Street, Ashgabat</p>
+        <p>Phone: +993 6XX XXX XXX</p>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <p>Mon–Sun: 10:00 – 22:00</p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <p><a href="#">Instagram</a> • <a href="#">Facebook</a></p>
+      </div>
+    </div>
+    <div class="bottom">© <span id="year"></span> Golden Spoon — Built by Developer</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
